@@ -1,0 +1,30 @@
+[0.021s] Invoking command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --build /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf -- -j4 -l4
+[0.062s] [35m[1mConsolidate compiler generated dependencies of target tf_listener[0m
+[0.096s] [ 16%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[0.110s] [ 50%] Built target static_tf_broadcaster
+[0.224s] [ 83%] Built target dynamic_tf_broadcaster
+[7.987s] [100%] [32m[1mLinking CXX executable tf_listener[0m
+[8.375s] [100%] Built target tf_listener
+[8.393s] Invoked command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --build /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf -- -j4 -l4
+[8.402s] Invoking command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --install /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf
+[8.407s] -- Install configuration: ""
+[8.408s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/static_tf_broadcaster
+[8.408s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/dynamic_tf_broadcaster
+[8.408s] -- Installing: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/tf_listener
+[8.412s] -- Set runtime path of "/home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/tf_listener" to ""
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/package_run_dependencies/demo_cpp_tf
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/parent_prefix_path/demo_cpp_tf
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.sh
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.dsv
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.sh
+[8.412s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.dsv
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.bash
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.sh
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.zsh
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.dsv
+[8.413s] -- Installing: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.dsv
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/packages/demo_cpp_tf
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig.cmake
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig-version.cmake
+[8.413s] -- Up-to-date: /home/zl/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.xml
+[8.414s] Invoked command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --install /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf

@@ -1,0 +1,2 @@
+Invoking command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --build /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf -- -j4 -l4
+Invoked command in '/home/zl/chapt5/chapt5_ws/build/demo_cpp_tf' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/zl/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/humble /usr/bin/cmake --build /home/zl/chapt5/chapt5_ws/build/demo_cpp_tf -- -j4 -l4
